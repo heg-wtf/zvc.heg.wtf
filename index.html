@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>ZVC - Static Site Generator for Python Developers | Jinja2 + GitHub Pages</title>
+    <meta name="description" content="ZVC is a Jinja2-powered static site generator built for Pythonistas. Deploy beautiful static sites to GitHub Pages with zero JavaScript tooling.">
+    <meta name="keywords" content="python, static site generator, jinja2, github pages, pythonista, ssg, static website, python web development">
+    <meta name="author" content="HEG Inc.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="ZVC - Static Sites for Python Developers">
+    <meta property="og:description" content="Jinja2-powered static site generator. Pure Python. GitHub Pages ready.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zvc.heg.wtf">
+    <meta property="og:image" content="https://zvc.heg.wtf/og-image.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ZVC - Static Sites for Python Developers">
+    <meta name="twitter:description" content="Jinja2-powered static site generator. Pure Python. GitHub Pages ready.">
+    <meta name="twitter:image" content="https://zvc.heg.wtf/og-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐍%3C/text%3E%3C/svg%3E">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "ZVC",
+      "description": "Jinja2-powered static site generator for Python developers",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Cross-platform",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "HEG Inc.",
+        "url": "https://heg.wtf"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <nav class="nav">
+            <div class="container">
+                <div class="nav-brand">
+                    <span class="logo">ZVC</span>
+                </div>
+                <div class="nav-links">
+                    <a href="https://pypi.org/project/zvc/" target="_blank" rel="noopener">PyPI</a>
+                    <a href="https://github.com/heg-wtf/zvc" target="_blank" rel="noopener">GitHub</a>
+                    <a href="#quick-start" class="btn-primary">Get Started</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container hero-content">
+            <h1 class="hero-title">
+                Static Sites.<br>
+                Jinja2.<br>
+                Pure Python.
+            </h1>
+            <p class="hero-subtitle">
+                The static site generator for developers who speak Python.
+            </p>
+
+            <div class="hero-cta">
+                <a href="#quick-start" class="btn btn-primary">Get Started</a>
+                <a href="https://pypi.org/project/zvc/" class="btn btn-secondary" target="_blank" rel="noopener">View on PyPI</a>
+            </div>
+
+            <div class="hero-code">
+                <pre><code><span class="code-comment"># Install ZVC</span>
+<span class="code-keyword">pip</span> install zvc
+
+<span class="code-comment"># Create your first site</span>
+<span class="code-keyword">zvc</span> init my-site
+<span class="code-keyword">cd</span> my-site
+<span class="code-keyword">zvc</span> build</code></pre>
+            </div>
+        </div>
+    </header>
+
+    <!-- Why ZVC Section -->
+    <section class="why-zvc" id="why-zvc">
+        <div class="container">
+            <h2 class="section-title">Why ZVC?</h2>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🐍</div>
+                    <h3>Pure Python</h3>
+                    <p>No Node.js, no npm, no webpack. Just Python and the tools you already know and love.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Jinja2 Templates</h3>
+                    <p>Leverage the powerful templating engine you're already familiar with. No new syntax to learn.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>GitHub Pages Native</h3>
+                    <p>Built specifically for seamless GitHub Pages deployment. One command to publish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Start Section -->
+    <section class="quick-start" id="quick-start">
+        <div class="container">
+            <h2 class="section-title">Quick Start</h2>
+
+            <div class="quick-start-content">
+                <div class="quick-start-step">
+                    <div class="step-number">1</div>
+                    <h3>Install</h3>
+                    <pre><code>pip install zvc</code></pre>
+                </div>
+
+                <div class="quick-start-step">
+                    <div class="step-number">2</div>
+                    <h3>Initialize</h3>
+                    <pre><code>zvc init my-awesome-site
+cd my-awesome-site</code></pre>
+                </div>
+
+                <div class="quick-start-step">
+                    <div class="step-number">3</div>
+                    <h3>Build & Deploy</h3>
+                    <pre><code>zvc build
+zvc serve  <span class="code-comment"># Preview locally</span></code></pre>
+                </div>
+            </div>
+
+            <div class="quick-start-footer">
+                <p>Deploy to GitHub Pages in seconds</p>
+                <a href="https://pypi.org/project/zvc/" class="link-arrow" target="_blank" rel="noopener">
+                    Read the documentation →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section class="use-cases" id="use-cases">
+        <div class="container">
+            <h2 class="section-title">Perfect For</h2>
+
+            <div class="use-cases-grid">
+                <div class="use-case">
+                    <h3>📝 Personal Blogs</h3>
+                    <p>Write in Markdown, render with Jinja2, deploy to GitHub Pages.</p>
+                </div>
+
+                <div class="use-case">
+                    <h3>📚 Project Documentation</h3>
+                    <p>Generate beautiful docs alongside your Python projects.</p>
+                </div>
+
+                <div class="use-case">
+                    <h3>💼 Portfolio Sites</h3>
+                    <p>Showcase your work with custom templates and styling.</p>
+                </div>
+
+                <div class="use-case">
+                    <h3>🎯 Landing Pages</h3>
+                    <p>Quick, static landing pages without the JavaScript overhead.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer Experience Section -->
+    <section class="developer-experience" id="developer-experience">
+        <div class="container">
+            <h2 class="section-title">Developer Experience</h2>
+
+            <div class="dx-content">
+                <div class="dx-feature">
+                    <h3>Simple Directory Structure</h3>
+                    <pre><code>my-site/
+├── templates/
+│   ├── base.html
+│   └── index.html
+├── content/
+│   └── posts/
+├── static/
+│   ├── css/
+│   └── js/
+└── config.yaml</code></pre>
+                </div>
+
+                <div class="dx-feature">
+                    <h3>Pythonic Configuration</h3>
+                    <pre><code><span class="code-comment"># config.yaml</span>
+site_name: My Awesome Site
+base_url: https://example.com
+
+build:
+  output_dir: dist
+
+templates:
+  engine: jinja2
+  auto_reload: true</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="community" id="community">
+        <div class="container">
+            <h2 class="section-title">Community & Support</h2>
+
+            <div class="community-links">
+                <a href="https://pypi.org/project/zvc/" class="community-card" target="_blank" rel="noopener">
+                    <div class="community-icon">📦</div>
+                    <h3>PyPI Package</h3>
+                    <p>Download and install from Python Package Index</p>
+                </a>
+
+                <a href="https://github.com/heg-wtf/zvc" class="community-card" target="_blank" rel="noopener">
+                    <div class="community-icon">💻</div>
+                    <h3>GitHub Repository</h3>
+                    <p>Source code, issues, and contributions</p>
+                </a>
+
+                <a href="https://github.com/heg-wtf/zvc/blob/main/README.md" class="community-card" target="_blank" rel="noopener">
+                    <div class="community-icon">📖</div>
+                    <h3>Documentation</h3>
+                    <p>Guides, tutorials, and API reference</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">ZVC</div>
+                    <p>Static sites, the Python way</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#why-zvc">Why ZVC</a>
+                        <a href="#quick-start">Quick Start</a>
+                        <a href="#use-cases">Use Cases</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="https://pypi.org/project/zvc/" target="_blank" rel="noopener">PyPI</a>
+                        <a href="https://github.com/heg-wtf/zvc" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://github.com/heg-wtf/zvc/blob/main/README.md" target="_blank" rel="noopener">Documentation</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="https://heg.wtf" target="_blank" rel="noopener">HEG Inc.</a>
+                        <a href="https://medium.com/@heg.wtf" target="_blank" rel="noopener">Blog</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 HEG Inc. All rights reserved.</p>
+                <p class="built-with">Built with ZVC 🐍</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Smooth Scroll Script -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

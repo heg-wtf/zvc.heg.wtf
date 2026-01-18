@@ -1,40 +1,74 @@
-# zvc.heg.wtf
+# ZVC Landing Page
 
-## 프로젝트 개요
+Official landing page for [ZVC](https://pypi.org/project/zvc/) - A Jinja2-powered static site generator for Python developers.
 
-zvc.heg.wtf 웹 애플리케이션 프로젝트입니다.
+**Live Site**: [https://zvc.heg.wtf](https://zvc.heg.wtf)
 
-## 기술 스택
+## Project Overview
 
-- **배포**: GitHub Pages (정적 페이지)
-- **백엔드**: Supabase
-  - Database (PostgreSQL)
-  - Storage
-  - Authentication
-  - Edge Functions
-  - Realtime
+This repository contains the landing page for ZVC, a Python-based static site generator built specifically for Pythonistas who want to deploy beautiful static sites to GitHub Pages without JavaScript tooling overhead.
 
-## 시작하기
+### Key Features
 
-### 요구사항
+- 🐍 **Pure Python** - No Node.js, npm, or webpack required
+- ⚡ **Jinja2 Templates** - Use the templating engine you already know
+- 🚀 **GitHub Pages Native** - Built for seamless deployment
+- 📱 **Fully Responsive** - Mobile-first design
+- ♿ **Accessible** - WCAG AA compliant
+- 🎯 **SEO Optimized** - Meta tags, Open Graph, Schema.org markup
 
-- Node.js (LTS 버전 권장)
-- Git
+## Technology Stack
 
-### 설치
+- **Static HTML/CSS/JavaScript** - No build process required
+- **GitHub Pages** - Static site hosting
+- **Custom Domain** - zvc.heg.wtf
 
+### Design System
+
+- **Colors**: Python Blue (#3776AB), Python Yellow (#FFD43B)
+- **Typography**: System fonts (Inter, SF Pro Display) + JetBrains Mono for code
+- **Style**: Minimalist brutalist hybrid with generous whitespace
+
+## Quick Start
+
+### Local Development
+
+1. Clone the repository:
 ```bash
 git clone https://github.com/heg-wtf/zvc.heg.wtf.git
 cd zvc.heg.wtf
 ```
 
-## 개발
+2. Open `index.html` in your browser:
+```bash
+# macOS
+open index.html
 
-개발 관련 정보는 추후 추가 예정입니다.
+# Linux
+xdg-open index.html
 
-## 배포
+# Or use a simple HTTP server
+python -m http.server 8000
+```
 
-GitHub Pages를 통해 자동 배포됩니다.
+3. Visit `http://localhost:8000`
+
+## Project Structure
+
+```
+zvc.heg.wtf/
+├── index.html          # Main landing page
+├── styles.css          # Stylesheet with brand design system
+├── CNAME               # Custom domain configuration
+├── CONCEPT.md          # Creative concept & branding guide
+└── README.md           # This file
+```
+
+## Deployment
+
+The site is automatically deployed to GitHub Pages when changes are pushed to the `main` branch.
+
+**Custom Domain**: Configured via `CNAME` file pointing to `zvc.heg.wtf`
 
 ## 기여하기
 
