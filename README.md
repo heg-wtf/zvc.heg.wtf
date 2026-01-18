@@ -28,6 +28,7 @@ This repository contains the landing page for ZVC, a Python-based static site ge
 - **Colors**: Python Blue (#3776AB), Python Yellow (#FFD43B)
 - **Typography**: System fonts (Inter, SF Pro Display) + JetBrains Mono for code
 - **Style**: Minimalist brutalist hybrid with generous whitespace
+- **Layout**: Vertical-focused design for improved readability
 
 ## Quick Start
 
@@ -35,7 +36,7 @@ This repository contains the landing page for ZVC, a Python-based static site ge
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/ash84-io/zvc.git
+git clone https://github.com/heg-wtf/zvc.heg.wtf.git
 cd zvc.heg.wtf
 ```
 
@@ -53,6 +54,16 @@ python -m http.server 8000
 
 3. Visit `http://localhost:8000`
 
+## Page Structure
+
+The landing page consists of clean, focused sections:
+
+1. **Hero Section** - Bold typography showcasing ZVC's core value proposition
+2. **Why ZVC** - Three key features (Pure Python, Jinja2 Templates, GitHub Pages Native)
+3. **Quick Start** - Three-step installation guide (vertical layout)
+4. **Perfect For** - Four use cases (vertical layout)
+5. **Footer** - Navigation and company information
+
 ## Project Structure
 
 ```
@@ -69,6 +80,13 @@ zvc.heg.wtf/
 The site is automatically deployed to GitHub Pages when changes are pushed to the `main` branch.
 
 **Custom Domain**: Configured via `CNAME` file pointing to `zvc.heg.wtf`
+
+### GitHub Pages Setup
+
+1. Go to repository Settings → Pages
+2. Source: Deploy from `main` branch
+3. Custom domain: `zvc.heg.wtf` (already configured via CNAME)
+4. Enforce HTTPS: Enabled
 
 ## 기여하기
 
