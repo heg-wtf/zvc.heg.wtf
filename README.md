@@ -35,7 +35,7 @@ This repository contains the landing page for ZVC, a Python-based static site ge
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/heg-wtf/zvc.heg.wtf.git
+git clone https://github.com/ash84-io/zvc.git
 cd zvc.heg.wtf
 ```
 

@@ -328,9 +328,12 @@ section {
 
 .quick-start-content {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: 1fr;
     gap: var(--spacing-lg);
     margin-bottom: var(--spacing-lg);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .quick-start-step {
@@ -400,8 +403,11 @@ section {
 
 .use-cases-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: 1fr;
     gap: var(--spacing-md);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .use-case {
@@ -421,80 +427,6 @@ section {
 }
 
 .use-case p {
-    color: var(--developer-gray);
-    margin-bottom: 0;
-}
-
-/* ===========================
-   Developer Experience Section
-   =========================== */
-
-.developer-experience {
-    background: var(--dark-gray);
-    color: var(--light-gray);
-}
-
-.developer-experience .section-title {
-    color: var(--white);
-}
-
-.dx-content {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-    gap: var(--spacing-lg);
-}
-
-.dx-feature h3 {
-    color: var(--python-yellow);
-    margin-bottom: var(--spacing-md);
-}
-
-.dx-feature pre {
-    background: #1A1A1A;
-    border: 1px solid #404040;
-}
-
-/* ===========================
-   Community Section
-   =========================== */
-
-.community {
-    background: var(--light-gray);
-}
-
-.community-links {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: var(--spacing-lg);
-}
-
-.community-card {
-    display: block;
-    background: var(--white);
-    padding: var(--spacing-lg);
-    border-radius: 12px;
-    text-align: center;
-    border: 2px solid #E5E7EB;
-    transition: all var(--transition-base);
-}
-
-.community-card:hover {
-    border-color: var(--python-blue);
-    transform: translateY(-4px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
-}
-
-.community-icon {
-    font-size: 3rem;
-    margin-bottom: var(--spacing-md);
-}
-
-.community-card h3 {
-    color: var(--python-blue);
-    margin-bottom: var(--spacing-sm);
-}
-
-.community-card p {
     color: var(--developer-gray);
     margin-bottom: 0;
 }
@@ -607,17 +539,7 @@ section {
         text-align: center;
     }
 
-    .dx-content {
-        grid-template-columns: 1fr;
-    }
-
-    .features-grid,
-    .use-cases-grid,
-    .community-links {
-        grid-template-columns: 1fr;
-    }
-
-    .quick-start-content {
+    .features-grid {
         grid-template-columns: 1fr;
     }
 }
